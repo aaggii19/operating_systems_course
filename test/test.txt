@@ -1,0 +1,6 @@
+this is a test
+- Commit reicht nicht zum hochladen. Es braucht noch push.
+- Squash vereint den aktuellen commit mit einem alten, welcher ausgewählt wird.
+- Drop löscht einen commit.
+- Fixup funktioniert wie squash aber entfernt die commit Nachricht des gewählten commits.
+    => Man kann damit die commit Historie aufräumen, z.B. falls es eine grosse Serie von kleinen Änderungen gibt.
